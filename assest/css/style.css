@@ -51,10 +51,13 @@ input{
 
 
 .largo2{
-  font-size: xx-small;
-  background: rgba(0, 0, 255, 0.473);
+  font-size: small;
+  background: rgba(0, 0, 255, 0.205);
+  
+  
 }
 .largo3{
   font-size:xx-large;
   background: rgba(160, 155, 155, 0.432);
+  color: white;
 }

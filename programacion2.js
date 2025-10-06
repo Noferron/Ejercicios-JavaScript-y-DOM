@@ -50,16 +50,16 @@ let largo = document.getElementById("largo");
 
 largo.addEventListener("mouseover",function(){
     largo.style.backgroundColor="blue";
+    largo.classList.remove("largo3");
+    largo.classList.add("largo2");
    
 });
 
 //Llama al estilo de css y lo aplica
-largo.addEventListener("mouseover",function(){
-    
-    largo.classList.add("largo2");
-});
 largo.addEventListener("mouseout", function() {
     largo.style.backgroundColor = "white";
+    largo.classList.remove("largo2");
+    largo.classList.add("largo3");
     
 });
 
