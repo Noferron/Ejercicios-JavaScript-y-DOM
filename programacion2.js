@@ -63,3 +63,10 @@ largo.addEventListener("mouseout", function() {
     
 });
 
+document.getElementById("nombre-usuario").addEventListener("input",function(casilla){
+    const nombre = casilla.target.value.trim();
+    document.getElementById("saludo-usuario").textContent = nombre
+    ? `Hola, bienvenido/a ${nombre}`
+    :'Aquí aparecerá el saludo';
+});
+
