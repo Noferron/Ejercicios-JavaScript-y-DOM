@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+}
+.grid{
+    display: grid;
+    grid-template:
+    "header header"
+    "aside main"
+    "aside main"
+    "footer footer";
+    grid-template-columns: 30% 1fr;
+    grid-template-rows: auto 1fr auto;
+}
+
+header{grid-template-areas: "header";
+background: rgba(0, 0, 255, 0.432);
+margin: 0;
+padding: 30px;
+text-align: center;}
+aside{grid-template-areas: "aside";
+}
+main{grid-template-areas: "main";
+text-align: center;
+font-size: x-large;
+font-family: Georgia, 'Times New Roman', Times, serif;
+padding: 30px;}
+
+button{
+    background: rgba(0, 0, 255, 0.438);
+    border-radius: 10px;
+}
+input{
+    border-radius: 10px;
+}
+.animacion {
+  width: 250px;
+  height: 200px;
+  
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 4s;  
+  animation-fill-mode: forwards;
+  margin-left:100px;
+  animation-play-state:paused;
+}
+
+@keyframes myAnimation {
+  from {top: 300px;}
+  to {top: 0px; background-color: blue;}
+}
+
+
+.largo2{
+  font-size: xx-small;
+  background: rgba(0, 0, 255, 0.473);
+}
+.largo3{
+  font-size:xx-large;
+  background: rgba(160, 155, 155, 0.432);
+}
